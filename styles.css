@@ -104,6 +104,10 @@ a {
 .gold-glow {
     color: var(--color-gold);
     text-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
+    font-size: clamp(0.9rem, 4.2vw, 2.8rem);
+    display: block;
+    margin-top: 0.5rem;
+    white-space: nowrap;
 }
 
 .badge {
@@ -261,9 +265,58 @@ a {
 }
 
 .logo {
-    font-size: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 1.25;
+}
+
+.logo-main {
+    font-size: 1.35rem;
     font-weight: 700;
     letter-spacing: 1px;
+}
+
+.logo-sub {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.5rem;
+    margin-top: 0.15rem;
+}
+
+.logo-author {
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: var(--color-text-bright);
+}
+
+.logo-univ {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--color-text-bright);
+}
+
+@media(max-width: 576px) {
+    .logo-main {
+        font-size: 1.15rem;
+    }
+    .logo-sub {
+        gap: 0.2rem;
+        max-width: 180px;
+    }
+    .logo-author {
+        font-size: 1.15rem;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    .logo-univ {
+        font-size: 0.7rem;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
 }
 
 .nav-menu {
