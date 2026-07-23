@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ร่วมสัมผัสตำนานและศรัทธากว่าร้อยปีในประเพณีผีขน บ้านศรีหลวงแจ้ซ้อน ตำบลแจ้ซ้อน อำเภอเมืองปาน จังหวัดลำปาง ประเพณีท้องถิ่นอันเป็นเอกลักษณ์ในช่วงวันแปดเป็ง (วันวิสาขบูชา)">
+    <meta name="keywords" content="ผีขน, แจ้ซ้อน, ลำปาง, ประเพณีผีขน, เมืองปาน, วันแปดเป็ง, เที่ยวลำปาง, วัฒนธรรมล้านนา">
+    <meta property="og:title" content="ตำนานศรัทธา ๑๐๐ ปี ประเพณีผีขน แจ้ซ้อน ลำปาง">
+    <meta property="og:description" content="ร่วมสัมผัสประเพณีท้องถิ่นอันเป็นเอกลักษณ์และสิริมงคลแห่งชีวิตของชาวบ้านศรีหลวงแจ้ซ้อน">
+    <meta property="og:image" content="ผีขน_1.jpg">
+    <meta property="og:type" content="website">
+    <title>ตำนานศรัทธา ๑๐๐ ปี ประเพณีผีขน แจ้ซ้อน ลำปาง</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Sarabun:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="main-header">
+        <div class="container navbar">
+            <a href="#" class="logo">
+                <span class="gold-text">ผีขน</span>แจ้ซ้อน
+            </a>
+            <nav class="nav-menu">
+                <a href="#hero" class="nav-link active">หน้าแรก</a>
+                <a href="#video-section" class="nav-link">วิดีโอตำนาน</a>
+                <a href="#history" class="nav-link">ประวัติและความเชื่อ</a>
+                <a href="#costume" class="nav-link">เครื่องแต่งกาย</a>
+                <a href="#gallery" class="nav-link">คลังภาพ</a>
+                <a href="#event-info" class="nav-link">ข้อมูลงาน</a>
+            </nav>
+            <div class="menu-toggle" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg-overlay"></div>
+            <div class="hero-content container text-center">
+                <p class="hero-subtitle scroll-reveal">อัตลักษณ์และความเชื่อแห่งลุ่มน้ำแม่มอญ</p>
+                <h1 class="hero-title scroll-reveal">ประเพณีผีขน<br><span class="gold-glow">บ้านศรีหลวงแจ้ซ้อน</span></h1>
+                <p class="hero-description scroll-reveal">สืบสานตำนานดวงวิญญาณบรรพบุรุษผู้ตามมาร่วมสร้างบุญกุศล สะพานบุญแห่งความศรัทธาของชาวอำเภอเมืองปาน จังหวัดลำปาง ที่จัดขึ้นปีละครั้งใน "วันแปดเป็ง"</p>
+                <div class="hero-actions scroll-reveal">
+                    <a href="#video-section" class="btn btn-primary"><i class="fa-solid fa-play"></i> ชมวิดีโอตำนาน</a>
+                    <a href="#history" class="btn btn-secondary">ศึกษาประวัติความเชื่อ</a>
+                </div>
+            </div>
+            <div class="scroll-down">
+                <a href="#video-section"><i class="fa-solid fa-chevron-down bounce"></i></a>
+            </div>
+        </section>
+
+        <!-- Video Showcase Section -->
+        <section id="video-section" class="video-section py-large bg-darker">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <span class="badge">วีดิทัศน์แนะนำ</span>
+                    <h2>สัมผัสบรรยากาศจริงผ่านภาพเคลื่อนไหว</h2>
+                    <p class="section-desc">วิดีโอตำนานและการละเล่นประเพณีผีขน สัมผัสความสนุกสนานผสมผสานความขลังอันเป็นเอกลักษณ์ของคนแจ้ซ้อน</p>
+                </div>
+                
+                <div class="video-wrapper scroll-reveal">
+                    <div class="video-container">
+                        <video id="phi-khon-video" poster="ผีขน_1.jpg">
+                            <source src="ตำนานผีขน.mp4" type="video/mp4">
+                            เบราว์เซอร์ของคุณไม่สนับสนุนการเล่นวิดีโอ
+                        </video>
+                        <div class="video-controls-overlay" id="video-overlay">
+                            <button class="play-btn" id="overlay-play-btn">
+                                <i class="fa-solid fa-play"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="video-custom-controls">
+                        <button class="ctrl-btn" id="play-pause-btn" title="เล่น/หยุด"><i class="fa-solid fa-play"></i></button>
+                        <span class="video-time" id="video-time">00:00 / 00:00</span>
+                        <div class="progress-bar-container" id="progress-container">
+                            <div class="progress-bar" id="progress-bar"></div>
+                        </div>
+                        <button class="ctrl-btn" id="mute-btn" title="ปิดเสียง"><i class="fa-solid fa-volume-high"></i></button>
+                        <button class="ctrl-btn" id="fullscreen-btn" title="เต็มหน้าจอ"><i class="fa-solid fa-expand"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- History & Beliefs Section -->
+        <section id="history" class="history-section py-large bg-dark">
+            <div class="container">
+                <div class="grid grid-2-col align-items-center">
+                    <div class="history-info scroll-reveal">
+                        <span class="badge badge-crimson">ประวัติและความเชื่อ</span>
+                        <h2>ดวงวิญญาณบรรพบุรุษ<br><span class="gold-text">ผู้มาร่วมสรงน้ำพระธาตุ</span></h2>
+                        <div class="divider"></div>
+                        <p class="lead">"ผีขน" ไม่ใช่ผีที่น่ากลัว แต่คือสัญลักษณ์แห่งความกตัญญูและความผูกพันระหว่างคนเป็นกับดวงวิญญาณผู้ล่วงลับ</p>
+                        <p>ตามความเชื่อที่สืบทอดกันมากว่า 100 ปี ณ บ้านศรีหลวงแจ้ซ้อน ชาวบ้านเชื่อว่าดวงวิญญาณของบรรพบุรุษที่ล่วงลับไปแล้ว จะเดินทางกลับมาร่วมอนุโมทนาบุญใหญ่ใน <strong>"วันแปดเป็ง"</strong> (ขึ้น 15 ค่ำ เดือน 8 เหนือ หรือวันวิสาขบูชา) ซึ่งเป็นวันสรงน้ำพระธาตุวัดศรีหลวงแจ้ซ้อน</p>
+                        <p>ในอดีต ผู้ที่ประสงค์จะแต่งตัวเป็นผีขน จะต้องเข้าไปทำพิธีเซ่นไหว้ขอบารมีและดึงดวงวิญญาณจากป่าช้าเข้ามาสถิตในร่าง เพื่อร่วมขบวนแห่ครัวตานและจุดบั้งไฟถวายเป็นพุทธบูชา การได้สวมบทบาทเป็นผีขนและเต้นรำหยอกล้อชาวบ้าน เชื่อว่าจะนำมาซึ่งความเป็นสิริมงคล ขจัดปัดเป่าสิ่งชั่วร้าย และเสริมสร้างรูปโฉมงดงามในชาติภพหน้า</p>
+                    </div>
+                    <div class="history-features scroll-reveal">
+                        <div class="belief-card">
+                            <div class="card-icon"><i class="fa-solid fa-hands-praying"></i></div>
+                            <div class="card-content">
+                                <h3>สรงน้ำพระธาตุและแห่ครัวตาน</h3>
+                                <p>ผีขนจะเต้นรำร่ายรำไปพร้อมกับขบวนเครื่องไทยทาน (ครัวตาน) และร่วมแห่บั้งไฟถวายบูชาพระธาตุวัดศรีหลวงแจ้ซ้อน</p>
+                            </div>
+                        </div>
+                        <div class="belief-card">
+                            <div class="card-icon"><i class="fa-solid fa-spaghetti-monster-toy"></i></div>
+                            <div class="card-content">
+                                <h3>ความสิริมงคลแก่ผู้เล่น</h3>
+                                <p>เชื่อว่าคนที่ไม่หล่อหรือมีตำหนิ หากมาแต่งตัวผีขนจะได้รับสิริมงคล ปลดเปลื้องทุกข์โศก และชาติหน้าจะมีรูปร่างหน้าตาดี</p>
+                            </div>
+                        </div>
+                        <div class="belief-card">
+                            <div class="card-icon"><i class="fa-solid fa-compass"></i></div>
+                            <div class="card-content">
+                                <h3>พิธีกรรมจากป่าช้าดั้งเดิม</h3>
+                                <p>การอัญเชิญดวงวิญญาณในป่าช้าเพื่อให้มาร่วมสนุกและรับส่วนบุญส่วนกุศล สะท้อนความกตัญญูกตเวทิตาต่อบรรพบุรุษ</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Comparison Block -->
+                <div class="comparison-box mt-large scroll-reveal">
+                    <h3 class="text-center mb-medium"><i class="fa-solid fa-code-compare gold-text"></i> ความแตกต่างที่งดงาม: ผีขน (แจ้ซ้อน) vs ผีตาโขน (เลย)</h3>
+                    <div class="grid grid-2-col gap-medium">
+                        <div class="comparison-card comp-green">
+                            <h4><span class="marker gold"></span> ประเพณีผีขน (บ้านศรีหลวงแจ้ซ้อน ลำปาง)</h4>
+                            <ul>
+                                <li><strong>ช่วงเวลา:</strong> จัดในวันวิสาขบูชา (วันแปดเป็ง) ของทุกปี</li>
+                                <li><strong>จุดประสงค์หลัก:</strong> ร่วมฉลองและสร้างความรื่นเริงในงานสรงน้ำพระธาตุวัดศรีหลวงแจ้ซ้อน และสรงน้ำพระตามประเพณี</li>
+                                <li><strong>การแต่งกาย:</strong> ชุดทำจากเศษผ้าเก่าหรือจีวรพระเก่า เน้นความ "รุงรังเหมือนมีขนปกคลุม" ตามชื่อผีขน</li>
+                                <li><strong>ความเชื่อดั้งเดิม:</strong> เชิญวิญญาณบรรพบุรุษมารับบุญกุศล และเปลี่ยนโชคชะตาของผู้สวมใส่</li>
+                            </ul>
+                        </div>
+                        <div class="comparison-card comp-red">
+                            <h4><span class="marker crimson"></span> ประเพณีผีตาโขน (ด่านซ้าย เลย)</h4>
+                            <ul>
+                                <li><strong>ช่วงเวลา:</strong> จัดในงานบุญหลวง (บุญพระเวสและบุญบั้งไฟ) มักอยู่ในช่วงเดือนมิถุนายน</li>
+                                <li><strong>จุดประสงค์หลัก:</strong> การละเล่นเพื่อบูชาสิ่งศักดิ์สิทธิ์และฉลองการเสด็จกลับของพระเวสสันดร</li>
+                                <li><strong>การแต่งกาย:</strong> หน้ากากทำจากหวดนึ่งข้าวเหนียวและทางมะพร้าวเพ้นท์สีสันสดใสชดช้อยสวยงาม</li>
+                                <li><strong>ความเชื่อดั้งเดิม:</strong> เกี่ยวโยงกับตำนานพุทธประวัติเมื่อครั้งพระเวสสันดรเสด็จกลับเข้าเมือง</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Costume Details Section -->
+        <section id="costume" class="costume-section py-large bg-darker relative">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <span class="badge">ความงดงามแห่งอัตลักษณ์</span>
+                    <h2>ลักษณะเครื่องแต่งกายและหน้ากาก</h2>
+                    <p class="section-desc">ความสร้างสรรค์จากสิ่งของรอบตัว สรรค์สร้างศิลปะพื้นบ้านที่สะท้อนวิถีชีวิตและความขลัง</p>
+                </div>
+
+                <div class="grid grid-3-col gap-medium">
+                    <div class="costume-card scroll-reveal">
+                        <div class="costume-icon"><i class="fa-solid fa-mask"></i></div>
+                        <h3>หน้ากากผีขน</h3>
+                        <p>หน้ากากจะทำด้วยวัสดุธรรมชาติในท้องถิ่นหรือวัสดุเหลือใช้ นำมาประดับประดา วาดลวดลายดุดันแต่ยังคงความขี้เล่น เพื่อซ่อนใบหน้าของผู้เล่นและแสดงรูปลักษณ์ของวิญญาณบรรพบุรุษที่มาเยือน</p>
+                    </div>
+                    <div class="costume-card scroll-reveal" style="animation-delay: 0.1s;">
+                        <div class="costume-icon"><i class="fa-solid fa-shirt"></i></div>
+                        <h3>ชุดผ้าเก่าที่รุงรัง</h3>
+                        <p>ตัวชุดทำขึ้นจากการเย็บต่อกันของเศษผ้าเก่า หรือใช้เศษจีวรพระสงฆ์เก่าที่ชาวบ้านบริจาค นำมาร้อยต่อกันจนดูหนาและมีลักษณะรุ่ยร่ายรุงรังเหมือนสัตว์มีขน ซึ่งเป็นที่มาของคำว่า "ผีขน"</p>
+                    </div>
+                    <div class="costume-card scroll-reveal" style="animation-delay: 0.2s;">
+                        <div class="costume-icon"><i class="fa-solid fa-music"></i></div>
+                        <h3>กระดิ่งและอุปกรณ์เคาะ</h3>
+                        <p>ผู้เล่นจะแขวนกระดิ่ง โลหะ หรือกระบอกไม้ไผ่ไว้รอบตัว เพื่อสร้างเสียงดังกริ๊งกร๊างและโป๊กเป๊กในยามก้าวย่างและเต้นรำ ทำให้เกิดความคึกคักและส่งสัญญาณความสนุกสนานไปทั่วขบวนแห่</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Gallery Section -->
+        <section id="gallery" class="gallery-section py-large bg-dark">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <span class="badge badge-crimson">คลังภาพประวัติศาสตร์</span>
+                    <h2>ภาพถ่ายประเพณีผีขนแจ้ซ้อน</h2>
+                    <p class="section-desc">คลิกที่รูปภาพเพื่อเปิดรับชมรายละเอียดความประณีตของชุดและหน้ากากผีขนในมุมมองที่ใหญ่ขึ้น</p>
+                </div>
+
+                <div class="gallery-grid scroll-reveal">
+                    <!-- Image Card 1 -->
+                    <div class="gallery-item" data-image="ผีขน_1.jpg">
+                        <div class="gallery-image-wrapper">
+                            <img src="ผีขน_1.jpg" alt="การแต่งกายและหน้ากากผีขนแจ้ซ้อน แบบที่ 1">
+                            <div class="gallery-overlay">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                <span>ขยายรูปภาพ</span>
+                            </div>
+                        </div>
+                        <div class="gallery-caption">
+                            <h3>หน้ากากผีขนดั้งเดิม</h3>
+                            <p>อัตลักษณ์ความงดงามของการสร้างสรรค์หน้ากากผีขนบ้านศรีหลวงแจ้ซ้อน</p>
+                        </div>
+                    </div>
+
+                    <!-- Image Card 2 -->
+                    <div class="gallery-item" data-image="ผีขน_2.jpg">
+                        <div class="gallery-image-wrapper">
+                            <img src="ผีขน_2.jpg" alt="การละเล่นผีขนในขบวนแห่สรงน้ำพระธาตุ">
+                            <div class="gallery-overlay">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                <span>ขยายรูปภาพ</span>
+                            </div>
+                        </div>
+                        <div class="gallery-caption">
+                            <h3>ความรื่นเริงในขบวนแห่</h3>
+                            <p>การแสดงความสนุกสนานและหยอกเย้าผู้มาร่วมสรงน้ำพระธาตุ</p>
+                        </div>
+                    </div>
+
+                    <!-- Image Card 3 -->
+                    <div class="gallery-item" data-image="ผีขน_3.jpg">
+                        <div class="gallery-image-wrapper">
+                            <img src="ผีขน_3.jpg" alt="หน้ากากผีขนแจ้ซ้อน ลวดลายวิจิตร">
+                            <div class="gallery-overlay">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                <span>ขยายรูปภาพ</span>
+                            </div>
+                        </div>
+                        <div class="gallery-caption">
+                            <h3>ศิลปะหน้าผีสะท้อนจิตวิญญาณ</h3>
+                            <p>ความละเมียดละไมของช่างพื้นบ้านในการวาดใบหน้าแสดงอารมณ์</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Event & Location Section -->
+        <section id="event-info" class="event-section py-large bg-darker">
+            <div class="container">
+                <div class="grid grid-2-col align-items-center">
+                    <div class="event-details scroll-reveal">
+                        <span class="badge">การเดินทางและช่วงเวลาจัดงาน</span>
+                        <h2>ข้อมูลสำหรับผู้สนใจเข้าร่วมชมงาน</h2>
+                        <div class="divider"></div>
+                        <p class="lead">หากคุณต้องการสัมผัสความขลังและวัฒนธรรมประเพณีดั้งเดิมนี้ด้วยตาตนเอง สามารถร่วมเดินทางมาท่องเที่ยวได้</p>
+                        
+                        <ul class="event-meta-list">
+                            <li>
+                                <div class="meta-icon"><i class="fa-regular fa-calendar-days"></i></div>
+                                <div class="meta-text">
+                                    <strong>ช่วงเวลาจัดงาน:</strong>
+                                    <span>ทุกปีในวันวิสาขบูชา (วันแปดเป็ง เดือน 8 เหนือ) ช่วงเวลาประมาณเดือนพฤษภาคม</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="meta-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="meta-text">
+                                    <strong>สถานที่จัดงาน:</strong>
+                                    <span>วัดศรีหลวงแจ้ซ้อน ต.แจ้ซ้อน อ.เมืองปาน จ.ลำปาง</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="meta-icon"><i class="fa-solid fa-circle-info"></i></div>
+                                <div class="meta-text">
+                                    <strong>ข้อปฏิบัติในการร่วมงาน:</strong>
+                                    <span>สามารถร่วมรำถวาย ถ่ายภาพ และสรงน้ำพระธาตุร่วมกับคนในพื้นที่ได้ด้วยกิริยาที่เคารพ</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="map-card scroll-reveal">
+                        <div class="map-header">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            <span>แผนที่ที่ตั้ง: วัดศรีหลวงแจ้ซ้อน</span>
+                        </div>
+                        <div class="map-iframe-container">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3774.2045952678125!2d99.46747517596853!3d18.833633859663784!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30d97bf97d363d23%3A0xe54e3b1c67d34191!2sWat%20Si%20Luang%20Chae%20Son!5e0!3m2!1sen!2sth!4v1700000000000!5m2!1sen!2sth" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                        <div class="map-footer text-center">
+                            <a href="https://maps.app.goo.gl/r66iXmXWszVqN6pT9" target="_blank" class="btn btn-outline btn-sm"><i class="fa-solid fa-location-arrow"></i> เปิดใน Google Maps</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container text-center">
+            <div class="footer-logo">
+                <span class="gold-text">ผีขน</span>แจ้ซ้อน ลำปาง
+            </div>
+            <p class="footer-copy">&copy; 2026 ร่วมสืบสานประเพณีไทยท้องถิ่น - บ้านศรีหลวงแจ้ซ้อน ต.แจ้ซ้อน อ.เมืองปาน จ.ลำปาง</p>
+            <p class="footer-info">พัฒนาขึ้นเพื่อส่งเสริมการท่องเที่ยวเชิงวัฒนธรรมและร่วมอนุรักษ์อัตลักษณ์ล้านนา</p>
+            <div class="social-links">
+                <a href="http://www.lampangculture.com" target="_blank" title="สำนักงานวัฒนธรรมจังหวัดลำปาง"><i class="fa-solid fa-globe"></i></a>
+                <a href="https://www.facebook.com" target="_blank" title="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.youtube.com" target="_blank" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Lightbox Overlay -->
+    <div id="lightbox" class="lightbox-overlay">
+        <span class="lightbox-close" id="lightbox-close">&times;</span>
+        <div class="lightbox-content-wrapper">
+            <img class="lightbox-img" id="lightbox-img" src="" alt="ขยายรูปภาพ">
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
