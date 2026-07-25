@@ -28,20 +28,25 @@
     <header class="main-header">
         <div class="container navbar">
             <a href="#" class="logo">
-                <div class="logo-main"><span class="gold-text">เมืองปาน</span>ฮ่วมใจสืบสานผีขน ปั้นเศรษฐกิจการท่องเที่ยวชุมชน</div>
+                <div class="logo-main" data-i18n-html="logo-main"><span class="gold-text">เมืองปาน</span>ฮ่วมใจสืบสานผีขน ปั้นเศรษฐกิจการท่องเที่ยวชุมชน</div>
                 <div class="logo-sub">
-                    <span class="logo-author">ดร.ศิริขวัญ ปัญญาเรียน</span>
-                    <span class="logo-univ">มหาวิทยาลัยเทคโนโลยีราชมงคลล้านนา ลำปาง</span>
+                    <span class="logo-author" data-i18n="logo-author">ดร.ศิริขวัญ ปัญญาเรียน</span>
+                    <span class="logo-univ" data-i18n="logo-univ">มหาวิทยาลัยเทคโนโลยีราชมงคลล้านนา ลำปาง</span>
                 </div>
             </a>
             <nav class="nav-menu">
-                <a href="#hero" class="nav-link active">หน้าแรก</a>
-                <a href="#video-section" class="nav-link">วิดีโอตำนาน</a>
-                <a href="#history" class="nav-link">ประวัติและความเชื่อ</a>
-                <a href="#costume" class="nav-link">เครื่องแต่งกาย</a>
-                <a href="#gallery" class="nav-link">คลังภาพ</a>
-                <a href="#event-info" class="nav-link">ข้อมูลงาน</a>
+                <a href="#hero" class="nav-link active" data-i18n="nav-home">หน้าแรก</a>
+                <a href="#video-section" class="nav-link" data-i18n="nav-video">วิดีโอตำนาน</a>
+                <a href="#history" class="nav-link" data-i18n="nav-history">ประวัติและความเชื่อ</a>
+                <a href="#costume" class="nav-link" data-i18n="nav-costume">เครื่องแต่งกาย</a>
+                <a href="#gallery" class="nav-link" data-i18n="nav-gallery">คลังภาพ</a>
+                <a href="#event-info" class="nav-link" data-i18n="nav-event">ข้อมูลงาน</a>
             </nav>
+            <div class="lang-selector">
+                <button class="lang-btn active" data-lang="th">TH</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="zh">ZH</button>
+            </div>
             <div class="menu-toggle" id="mobile-menu-btn">
                 <i class="fa-solid fa-bars"></i>
             </div>
@@ -53,12 +58,12 @@
         <section id="hero" class="hero-section">
             <div class="hero-bg-overlay"></div>
             <div class="hero-content container text-center">
-                <p class="hero-subtitle scroll-reveal">โครงการเมืองปานฮ่วมใจ</p>
-                <h1 class="hero-title scroll-reveal">สืบสานผีขน<br><span class="gold-glow">ปั้นเศรษฐกิจการท่องเที่ยวชุมชน (ปีที่ 1)</span></h1>
-                <p class="hero-description scroll-reveal">สืบสานตำนานดวงวิญญาณบรรพบุรุษผู้ตามมาร่วมสร้างบุญกุศล สะพานบุญแห่งความศรัทธาของชาวบ้านศรีหลวงแจ้ซ้อน อำเภอเมืองปาน จังหวัดลำปาง ที่จัดขึ้นปีละครั้งใน "วันแปดเป็ง"</p>
+                <p class="hero-subtitle scroll-reveal" data-i18n="hero-sub">โครงการเมืองปานฮ่วมใจ</p>
+                <h1 class="hero-title scroll-reveal" data-i18n-html="hero-title">สืบสานผีขน<br><span class="gold-glow">ปั้นเศรษฐกิจการท่องเที่ยวชุมชน (ปีที่ 1)</span></h1>
+                <p class="hero-description scroll-reveal" data-i18n="hero-desc">สืบสานตำนานดวงวิญญาณบรรพบุรุษผู้ตามมาร่วมสร้างบุญกุศล สะพานบุญแห่งความศรัทธาของชาวบ้านศรีหลวงแจ้ซ้อน อำเภอเมืองปาน จังหวัดลำปาง ที่จัดขึ้นปีละครั้งใน "วันแปดเป็ง"</p>
                 <div class="hero-actions scroll-reveal">
-                    <a href="#video-section" class="btn btn-primary"><i class="fa-solid fa-play"></i> ชมวิดีโอตำนาน</a>
-                    <a href="#history" class="btn btn-secondary">ศึกษาประวัติความเชื่อ</a>
+                    <a href="#video-section" class="btn btn-primary" data-i18n-html="hero-btn-play"><i class="fa-solid fa-play"></i> ชมวิดีโอตำนาน</a>
+                    <a href="#history" class="btn btn-secondary" data-i18n="hero-btn-study">ศึกษาประวัติความเชื่อ</a>
                 </div>
             </div>
             <div class="scroll-down">
@@ -70,9 +75,9 @@
         <section id="video-section" class="video-section py-large bg-darker">
             <div class="container">
                 <div class="section-header text-center scroll-reveal">
-                    <span class="badge">วีดิทัศน์แนะนำ</span>
-                    <h2>สัมผัสบรรยากาศจริงผ่านภาพเคลื่อนไหว</h2>
-                    <p class="section-desc">วิดีโอตำนานและการละเล่นประเพณีผีขน สัมผัสความสนุกสนานผสมผสานความขลังอันเป็นเอกลักษณ์ของคนแจ้ซ้อน</p>
+                    <span class="badge" data-i18n="video-badge">วีดิทัศน์แนะนำ</span>
+                    <h2 data-i18n="video-title">สัมผัสบรรยากาศจริงผ่านภาพเคลื่อนไหว</h2>
+                    <p class="section-desc" data-i18n="video-desc">วิดีโอตำนานและการละเล่นประเพณีผีขน สัมผัสความสนุกสนานผสมผสานความขลังอันเป็นเอกลักษณ์ของคนแจ้ซ้อน</p>
                 </div>
                 
                 <div class="video-wrapper scroll-reveal">
@@ -105,33 +110,33 @@
             <div class="container">
                 <div class="grid grid-2-col align-items-center">
                     <div class="history-info scroll-reveal">
-                        <span class="badge badge-crimson">ประวัติและความเชื่อ</span>
-                        <h2>ดวงวิญญาณบรรพบุรุษ<br><span class="gold-text">ผู้มาร่วมสรงน้ำพระธาตุ</span></h2>
+                        <span class="badge badge-crimson" data-i18n="history-badge">ประวัติและความเชื่อ</span>
+                        <h2 data-i18n-html="history-title">ดวงวิญญาณบรรพบุรุษ<br><span class="gold-text">ผู้มาร่วมสรงน้ำพระธาตุ</span></h2>
                         <div class="divider"></div>
-                        <p class="lead">"ผีขน" ไม่ใช่ผีที่น่ากลัว แต่คือสัญลักษณ์แห่งความกตัญญูและความผูกพันระหว่างคนเป็นกับดวงวิญญาณผู้ล่วงลับ</p>
-                        <p>ตามความเชื่อที่สืบทอดกันมากว่า 100 ปี ณ บ้านศรีหลวงแจ้ซ้อน ชาวบ้านเชื่อว่าดวงวิญญาณของบรรพบุรุษที่ล่วงลับไปแล้ว จะเดินทางกลับมาร่วมอนุโมทนาบุญใหญ่ใน <strong>"วันแปดเป็ง"</strong> (ขึ้น 15 ค่ำ เดือน 8 เหนือ หรือวันวิสาขบูชา) ซึ่งเป็นวันสรงน้ำพระธาตุวัดศรีหลวงแจ้ซ้อน</p>
-                        <p>ในอดีต ผู้ที่ประสงค์จะแต่งตัวเป็นผีขน จะต้องเข้าไปทำพิธีเซ่นไหว้ขอบารมีและดึงดวงวิญญาณจากป่าช้าเข้ามาสถิตในร่าง เพื่อร่วมขบวนแห่ครัวตานและจุดบั้งไฟถวายเป็นพุทธบูชา การได้สวมบทบาทเป็นผีขนและเต้นรำหยอกล้อชาวบ้าน เชื่อว่าจะนำมาซึ่งความเป็นสิริมงคล ขจัดปัดเป่าสิ่งชั่วร้าย และเสริมสร้างรูปโฉมงดงามในชาติภพหน้า</p>
+                        <p class="lead" data-i18n="history-lead">"ผีขน" ไม่ใช่ผีที่น่ากลัว แต่คือสัญลักษณ์แห่งความกตัญญูและความผูกพันระหว่างคนเป็นกับดวงวิญญาณผู้ล่วงลับ</p>
+                        <p data-i18n-html="history-p1">ตามความเชื่อที่สืบทอดกันมากว่า 100 ปี ณ บ้านศรีหลวงแจ้ซ้อน ชาวบ้านเชื่อว่าดวงวิญญาณของบรรพบุรุษที่ล่วงลับไปแล้ว จะเดินทางกลับมาร่วมอนุโมทนาบุญใหญ่ใน <strong>"วันแปดเป็ง"</strong> (ขึ้น 15 ค่ำ เดือน 8 เหนือ หรือวันวิสาขบูชา) ซึ่งเป็นวันสรงน้ำพระธาตุวัดศรีหลวงแจ้ซ้อน</p>
+                        <p data-i18n-html="history-p2">ในอดีต ผู้ที่ประสงค์จะแต่งตัวเป็นผีขน จะต้องเข้าไปทำพิธีเซ่นไหว้ขอบารมีและดึงดวงวิญญาณจากป่าช้าเข้ามาสถิตในร่าง เพื่อร่วมขบวนแห่ครัวตานและจุดบั้งไฟถวายเป็นพุทธบูชา การได้สวมบทบาทเป็นผีขนและเต้นรำหยอกล้อชาวบ้าน เชื่อว่าจะนำมาซึ่งความเป็นสิริมงคล ขจัดปัดเป่าสิ่งชั่วร้าย และเสริมสร้างรูปโฉมงดงามในชาติภพหน้า</p>
                     </div>
                     <div class="history-features scroll-reveal">
                         <div class="belief-card">
                             <div class="card-icon"><i class="fa-solid fa-hands-praying"></i></div>
                             <div class="card-content">
-                                <h3>สรงน้ำพระธาตุและแห่ครัวตาน</h3>
-                                <p>ผีขนจะเต้นรำร่ายรำไปพร้อมกับขบวนเครื่องไทยทาน (ครัวตาน) และร่วมแห่บั้งไฟถวายบูชาพระธาตุวัดศรีหลวงแจ้ซ้อน</p>
+                                <h3 data-i18n="card-title-1">สรงน้ำพระธาตุและแห่ครัวตาน</h3>
+                                <p data-i18n="card-desc-1">ผีขนจะเต้นรำร่ายรำไปพร้อมกับขบวนเครื่องไทยทาน (ครัวตาน) และร่วมแห่บั้งไฟถวายบูชาพระธาตุวัดศรีหลวงแจ้ซ้อน</p>
                             </div>
                         </div>
                         <div class="belief-card">
                             <div class="card-icon"><i class="fa-solid fa-spaghetti-monster-toy"></i></div>
                             <div class="card-content">
-                                <h3>ความสิริมงคลแก่ผู้เล่น</h3>
-                                <p>เชื่อว่าคนที่ไม่หล่อหรือมีตำหนิ หากมาแต่งตัวผีขนจะได้รับสิริมงคล ปลดเปลื้องทุกข์โศก และชาติหน้าจะมีรูปร่างหน้าตาดี</p>
+                                <h3 data-i18n="card-title-2">ความสิริมงคลแก่ผู้เล่น</h3>
+                                <p data-i18n="card-desc-2">เชื่อว่าคนที่ไม่หล่อหรือมีตำหนิ หากมาแต่งตัวผีขนจะได้รับสิริมงคล ปลดเปลื้องทุกข์โศก และชาติหน้าจะมีรูปร่างหน้าตาดี</p>
                             </div>
                         </div>
                         <div class="belief-card">
                             <div class="card-icon"><i class="fa-solid fa-compass"></i></div>
                             <div class="card-content">
-                                <h3>พิธีกรรมจากป่าช้าดั้งเดิม</h3>
-                                <p>การอัญเชิญดวงวิญญาณในป่าช้าเพื่อให้มาร่วมสนุกและรับส่วนบุญส่วนกุศล สะท้อนความกตัญญูกตเวทิตาต่อบรรพบุรุษ</p>
+                                <h3 data-i18n="card-title-3">พิธีกรรมจากป่าช้าดั้งเดิม</h3>
+                                <p data-i18n="card-desc-3">การอัญเชิญดวงวิญญาณในป่าช้าเพื่อให้มาร่วมสนุกและรับส่วนบุญส่วนกุศล สะท้อนความกตัญญูกตเวทิตาต่อบรรพบุรุษ</p>
                             </div>
                         </div>
                     </div>
@@ -139,24 +144,24 @@
 
                 <!-- Comparison Block -->
                 <div class="comparison-box mt-large scroll-reveal">
-                    <h3 class="text-center mb-medium"><i class="fa-solid fa-code-compare gold-text"></i> ความแตกต่างที่งดงาม: ผีขน (แจ้ซ้อน) vs ผีตาโขน (เลย)</h3>
+                    <h3 class="text-center mb-medium" data-i18n-html="comp-title"><i class="fa-solid fa-code-compare gold-text"></i> ความแตกต่างที่งดงาม: ผีขน (แจ้ซ้อน) vs ผีตาโขน (เลย)</h3>
                     <div class="grid grid-2-col gap-medium">
                         <div class="comparison-card comp-green">
-                            <h4><span class="marker gold"></span> ประเพณีผีขน (บ้านศรีหลวงแจ้ซ้อน ลำปาง)</h4>
+                            <h4 data-i18n-html="comp-title-lanna"><span class="marker gold"></span> ประเพณีผีขน (บ้านศรีหลวงแจ้ซ้อน ลำปาง)</h4>
                             <ul>
-                                <li><strong>ช่วงเวลา:</strong> จัดในวันวิสาขบูชา (วันแปดเป็ง) ของทุกปี</li>
-                                <li><strong>จุดประสงค์หลัก:</strong> ร่วมฉลองและสร้างความรื่นเริงในงานสรงน้ำพระธาตุวัดศรีหลวงแจ้ซ้อน และสรงน้ำพระตามประเพณี</li>
-                                <li><strong>การแต่งกาย:</strong> ชุดทำจากเศษผ้าเก่าหรือจีวรพระเก่า เน้นความ "รุงรังเหมือนมีขนปกคลุม" ตามชื่อผีขน</li>
-                                <li><strong>ความเชื่อดั้งเดิม:</strong> เชิญวิญญาณบรรพบุรุษมารับบุญกุศล และเปลี่ยนโชคชะตาของผู้สวมใส่</li>
+                                <li data-i18n-html="comp-lanna-time"><strong>ช่วงเวลา:</strong> จัดในวันวิสาขบูชา (วันแปดเป็ง) ของทุกปี</li>
+                                <li data-i18n-html="comp-lanna-purpose"><strong>จุดประสงค์หลัก:</strong> ร่วมฉลองและสร้างความรื่นเริงในงานสรงน้ำพระธาตุวัดศรีหลวงแจ้ซ้อน และสรงน้ำพระตามประเพณี</li>
+                                <li data-i18n-html="comp-lanna-costume"><strong>การแต่งกาย:</strong> ชุดทำจากเศษผ้าเก่าหรือจีวรพระเก่า เน้นความ "รุงรังเหมือนมีขนปกคลุม" ตามชื่อผีขน</li>
+                                <li data-i18n-html="comp-lanna-belief"><strong>ความเชื่อดั้งเดิม:</strong> เชิญวิญญาณบรรพบุรุษมารับบุญกุศล และเปลี่ยนโชคชะตาของผู้สวมใส่</li>
                             </ul>
                         </div>
                         <div class="comparison-card comp-red">
-                            <h4><span class="marker crimson"></span> ประเพณีผีตาโขน (ด่านซ้าย เลย)</h4>
+                            <h4 data-i18n-html="comp-title-loei"><span class="marker crimson"></span> ประเพณีผีตาโขน (ด่านซ้าย เลย)</h4>
                             <ul>
-                                <li><strong>ช่วงเวลา:</strong> จัดในงานบุญหลวง (บุญพระเวสและบุญบั้งไฟ) มักอยู่ในช่วงเดือนมิถุนายน</li>
-                                <li><strong>จุดประสงค์หลัก:</strong> การละเล่นเพื่อบูชาสิ่งศักดิ์สิทธิ์และฉลองการเสด็จกลับของพระเวสสันดร</li>
-                                <li><strong>การแต่งกาย:</strong> หน้ากากทำจากหวดนึ่งข้าวเหนียวและทางมะพร้าวเพ้นท์สีสันสดใสชดช้อยสวยงาม</li>
-                                <li><strong>ความเชื่อดั้งเดิม:</strong> เกี่ยวโยงกับตำนานพุทธประวัติเมื่อครั้งพระเวสสันดรเสด็จกลับเข้าเมือง</li>
+                                <li data-i18n-html="comp-loei-time"><strong>ช่วงเวลา:</strong> จัดในงานบุญหลวง (บุญพระเวสและบุญบั้งไฟ) มักอยู่ในช่วงเดือนมิถุนายน</li>
+                                <li data-i18n-html="comp-loei-purpose"><strong>จุดประสงค์หลัก:</strong> การละเล่นเพื่อบูชาสิ่งศักดิ์สิทธิ์และฉลองการเสด็จกลับของพระเวสสันดร</li>
+                                <li data-i18n-html="comp-loei-costume"><strong>การแต่งกาย:</strong> หน้ากากทำจากหวดนึ่งข้าวเหนียวและทางมะพร้าวเพ้นท์สีสันสดใสชดช้อยสวยงาม</li>
+                                <li data-i18n-html="comp-loei-belief"><strong>ความเชื่อดั้งเดิม:</strong> เกี่ยวโยงกับตำนานพุทธประวัติเมื่อครั้งพระเวสสันดรเสด็จกลับเข้าเมือง</li>
                             </ul>
                         </div>
                     </div>
@@ -168,26 +173,26 @@
         <section id="costume" class="costume-section py-large bg-darker relative">
             <div class="container">
                 <div class="section-header text-center scroll-reveal">
-                    <span class="badge">ความงดงามแห่งอัตลักษณ์</span>
-                    <h2>ลักษณะเครื่องแต่งกายและหน้ากาก</h2>
-                    <p class="section-desc">ความสร้างสรรค์จากสิ่งของรอบตัว สรรค์สร้างศิลปะพื้นบ้านที่สะท้อนวิถีชีวิตและความขลัง</p>
+                    <span class="badge" data-i18n="costume-badge">ความงดงามแห่งอัตลักษณ์</span>
+                    <h2 data-i18n="costume-title">ลักษณะเครื่องแต่งกายและหน้ากาก</h2>
+                    <p class="section-desc" data-i18n="costume-desc">ความสร้างสรรค์จากสิ่งของรอบตัว สรรค์สร้างศิลปะพื้นบ้านที่สะท้อนวิถีชีวิตและความขลัง</p>
                 </div>
 
                 <div class="grid grid-3-col gap-medium">
                     <div class="costume-card scroll-reveal">
                         <div class="costume-icon"><i class="fa-solid fa-mask"></i></div>
-                        <h3>หน้ากากผีขน</h3>
-                        <p>หน้ากากจะทำด้วยวัสดุธรรมชาติในท้องถิ่นหรือวัสดุเหลือใช้ นำมาประดับประดา วาดลวดลายดุดันแต่ยังคงความขี้เล่น เพื่อซ่อนใบหน้าของผู้เล่นและแสดงรูปลักษณ์ของวิญญาณบรรพบุรุษที่มาเยือน</p>
+                        <h3 data-i18n="costume-card-title-1">หน้ากากผีขน</h3>
+                        <p data-i18n="costume-card-desc-1">หน้ากากจะทำด้วยวัสดุธรรมชาติในท้องถิ่นหรือวัสดุเหลือใช้ นำมาประดับประดา วาดลวดลายดุดันแต่ยังคงความขี้เล่น เพื่อซ่อนใบหน้าของผู้เล่นและแสดงรูปลักษณ์ของวิญญาณบรรพบุรุษที่มาเยือน</p>
                     </div>
                     <div class="costume-card scroll-reveal" style="animation-delay: 0.1s;">
                         <div class="costume-icon"><i class="fa-solid fa-shirt"></i></div>
-                        <h3>ชุดผ้าเก่าที่รุงรัง</h3>
-                        <p>ตัวชุดทำขึ้นจากการเย็บต่อกันของเศษผ้าเก่า หรือใช้เศษจีวรพระสงฆ์เก่าที่ชาวบ้านบริจาค นำมาร้อยต่อกันจนดูหนาและมีลักษณะรุ่ยร่ายรุงรังเหมือนสัตว์มีขน ซึ่งเป็นที่มาของคำว่า "ผีขน"</p>
+                        <h3 data-i18n="costume-card-title-2">ชุดผ้าเก่าที่รุงรัง</h3>
+                        <p data-i18n="costume-card-desc-2">ตัวชุดทำขึ้นจากการเย็บต่อกันของเศษผ้าเก่า หรือใช้เศษจีวรพระสงฆ์เก่าที่ชาวบ้านบริจาค นำมาร้อยต่อกันจนดูหนาและมีลักษณะรุ่ยร่ายรุงรังเหมือนสัตว์มีขน ซึ่งเป็นที่มาของคำว่า "ผีขน"</p>
                     </div>
                     <div class="costume-card scroll-reveal" style="animation-delay: 0.2s;">
                         <div class="costume-icon"><i class="fa-solid fa-music"></i></div>
-                        <h3>กระดิ่งและอุปกรณ์เคาะ</h3>
-                        <p>ผู้เล่นจะแขวนกระดิ่ง โลหะ หรือกระบอกไม้ไผ่ไว้รอบตัว เพื่อสร้างเสียงดังกริ๊งกร๊างและโป๊กเป๊กในยามก้าวย่างและเต้นรำ ทำให้เกิดความคึกคักและส่งสัญญาณความสนุกสนานไปทั่วขบวนแห่</p>
+                        <h3 data-i18n="costume-card-title-3">กระดิ่งและอุปกรณ์เคาะ</h3>
+                        <p data-i18n="costume-card-desc-3">ผู้เล่นจะแขวนกระดิ่ง โลหะ หรือกระบอกไม้ไผ่ไว้รอบตัว เพื่อสร้างเสียงดังกริ๊งกร๊างและโป๊กเป๊กในยามก้าวย่างและเต้นรำ ทำให้เกิดความคึกคักและส่งสัญญาณความสนุกสนานไปทั่วขบวนแห่</p>
                     </div>
                 </div>
             </div>
@@ -197,9 +202,9 @@
         <section id="gallery" class="gallery-section py-large bg-dark">
             <div class="container">
                 <div class="section-header text-center scroll-reveal">
-                    <span class="badge badge-crimson">คลังภาพประวัติศาสตร์</span>
-                    <h2>ภาพถ่ายประเพณีผีขนแจ้ซ้อน</h2>
-                    <p class="section-desc">คลิกที่รูปภาพเพื่อเปิดรับชมรายละเอียดความประณีตของชุดและหน้ากากผีขนในมุมมองที่ใหญ่ขึ้น</p>
+                    <span class="badge badge-crimson" data-i18n="gallery-badge">คลังภาพประวัติศาสตร์</span>
+                    <h2 data-i18n="gallery-title">ภาพถ่ายประเพณีผีขนแจ้ซ้อน</h2>
+                    <p class="section-desc" data-i18n="gallery-desc">คลิกที่รูปภาพเพื่อเปิดรับชมรายละเอียดความประณีตของชุดและหน้ากากผีขนในมุมมองที่ใหญ่ขึ้น</p>
                 </div>
 
                 <div class="gallery-grid scroll-reveal">
@@ -209,12 +214,12 @@
                             <img src="ผีขน_1.jpg" alt="การแต่งกายและหน้ากากผีขนแจ้ซ้อน แบบที่ 1">
                             <div class="gallery-overlay">
                                 <i class="fa-solid fa-magnifying-glass-plus"></i>
-                                <span>ขยายรูปภาพ</span>
+                                <span data-i18n="gallery-zoom">ขยายรูปภาพ</span>
                             </div>
                         </div>
                         <div class="gallery-caption">
-                            <h3>หน้ากากผีขนดั้งเดิม</h3>
-                            <p>อัตลักษณ์ความงดงามของการสร้างสรรค์หน้ากากผีขนบ้านศรีหลวงแจ้ซ้อน</p>
+                            <h3 data-i18n="gallery-img-t-1">หน้ากากผีขนดั้งเดิม</h3>
+                            <p data-i18n="gallery-img-d-1">อัตลักษณ์ความงดงามของการสร้างสรรค์หน้ากากผีขนบ้านศรีหลวงแจ้ซ้อน</p>
                         </div>
                     </div>
 
@@ -224,12 +229,12 @@
                             <img src="ผีขน_2.jpg" alt="การละเล่นผีขนในขบวนแห่สรงน้ำพระธาตุ">
                             <div class="gallery-overlay">
                                 <i class="fa-solid fa-magnifying-glass-plus"></i>
-                                <span>ขยายรูปภาพ</span>
+                                <span data-i18n="gallery-zoom">ขยายรูปภาพ</span>
                             </div>
                         </div>
                         <div class="gallery-caption">
-                            <h3>ความรื่นเริงในขบวนแห่</h3>
-                            <p>การแสดงความสนุกสนานและหยอกเย้าผู้มาร่วมสรงน้ำพระธาตุ</p>
+                            <h3 data-i18n="gallery-img-t-2">ความรื่นเริงในขบวนแห่</h3>
+                            <p data-i18n="gallery-img-d-2">การแสดงความสนุกสนานและหยอกเย้าผู้มาร่วมสรงน้ำพระธาตุ</p>
                         </div>
                     </div>
 
@@ -239,12 +244,12 @@
                             <img src="ผีขน_3.jpg" alt="หน้ากากผีขนแจ้ซ้อน ลวดลายวิจิตร">
                             <div class="gallery-overlay">
                                 <i class="fa-solid fa-magnifying-glass-plus"></i>
-                                <span>ขยายรูปภาพ</span>
+                                <span data-i18n="gallery-zoom">ขยายรูปภาพ</span>
                             </div>
                         </div>
                         <div class="gallery-caption">
-                            <h3>ศิลปะหน้าผีสะท้อนจิตวิญญาณ</h3>
-                            <p>ความละเมียดละไมของช่างพื้นบ้านในการวาดใบหน้าแสดงอารมณ์</p>
+                            <h3 data-i18n="gallery-img-t-3">ศิลปะหน้าผีสะท้อนจิตวิญญาณ</h3>
+                            <p data-i18n="gallery-img-d-3">ความละเมียดละไมของช่างพื้นบ้านในการวาดใบหน้าแสดงอารมณ์</p>
                         </div>
                     </div>
 
@@ -254,12 +259,12 @@
                             <img src="Picture2.jpg" alt="ผลิตภัณฑ์กระเป๋าแฮนด์เมดลายผีขนแจ้ซ้อน">
                             <div class="gallery-overlay">
                                 <i class="fa-solid fa-magnifying-glass-plus"></i>
-                                <span>ขยายรูปภาพ</span>
+                                <span data-i18n="gallery-zoom">ขยายรูปภาพ</span>
                             </div>
                         </div>
                         <div class="gallery-caption">
-                            <h3>กระเป๋าที่ระลึกอัตลักษณ์ผีขน</h3>
-                            <p>งานทำมือสร้างสรรค์โดยกลุ่มแม่บ้านและชุมชนเพื่อเพิ่มมูลค่าเศรษฐกิจท้องถิ่น</p>
+                            <h3 data-i18n="gallery-img-t-4">กระเป๋าที่ระลึกอัตลักษณ์ผีขน</h3>
+                            <p data-i18n="gallery-img-d-4">งานทำมือสร้างสรรค์โดยกลุ่มแม่บ้านและชุมชนเพื่อเพิ่มมูลค่าเศรษฐกิจท้องถิ่น</p>
                         </div>
                     </div>
 
@@ -269,12 +274,12 @@
                             <img src="Picture3.jpg" alt="กิจกรรมเวิร์กชอปทำหน้ากากและหัตถกรรมผีขน">
                             <div class="gallery-overlay">
                                 <i class="fa-solid fa-magnifying-glass-plus"></i>
-                                <span>ขยายรูปภาพ</span>
+                                <span data-i18n="gallery-zoom">ขยายรูปภาพ</span>
                             </div>
                         </div>
                         <div class="gallery-caption">
-                            <h3>กิจกรรมการท่องเที่ยวเชิงสร้างสรรค์</h3>
-                            <p>นักท่องเที่ยวและชุมชนร่วมเรียนรู้วิธีการทำหน้ากากและสินค้าที่ระลึก</p>
+                            <h3 data-i18n="gallery-img-t-5">กิจกรรมการท่องเที่ยวเชิงสร้างสรรค์</h3>
+                            <p data-i18n="gallery-img-d-5">นักท่องเที่ยวและชุมชนร่วมเรียนรู้วิธีการทำหน้ากากและสินค้าที่ระลึก</p>
                         </div>
                     </div>
 
@@ -284,12 +289,12 @@
                             <img src="Picture4.jpg" alt="ผลิตภัณฑ์ของที่ระลึกสร้างสรรค์ชิ้นอื่นๆ">
                             <div class="gallery-overlay">
                                 <i class="fa-solid fa-magnifying-glass-plus"></i>
-                                <span>ขยายรูปภาพ</span>
+                                <span data-i18n="gallery-zoom">ขยายรูปภาพ</span>
                             </div>
                         </div>
                         <div class="gallery-caption">
-                            <h3>สินค้าชุมชนเพื่อการท่องเที่ยว</h3>
-                            <p>ต่อยอดศิลปวัฒนธรรมผีขนดั้งเดิมสู่ผลิตภัณฑ์ของฝากที่เป็นสากล</p>
+                            <h3 data-i18n="gallery-img-t-6">สินค้าชุมชนเพื่อการท่องเที่ยว</h3>
+                            <p data-i18n="gallery-img-d-6">ต่อยอดศิลปวัฒนธรรมผีขนดั้งเดิมสู่ผลิตภัณฑ์ของฝากที่เป็นสากล</p>
                         </div>
                     </div>
                 </div>
@@ -301,31 +306,31 @@
             <div class="container">
                 <div class="grid grid-2-col align-items-center">
                     <div class="event-details scroll-reveal">
-                        <span class="badge">การเดินทางและช่วงเวลาจัดงาน</span>
-                        <h2>ข้อมูลสำหรับผู้สนใจเข้าร่วมชมงาน</h2>
+                        <span class="badge" data-i18n="event-badge">การเดินทางและช่วงเวลาจัดงาน</span>
+                        <h2 data-i18n="event-title">ข้อมูลสำหรับผู้สนใจเข้าร่วมชมงาน</h2>
                         <div class="divider"></div>
-                        <p class="lead">หากคุณต้องการสัมผัสความขลังและวัฒนธรรมประเพณีดั้งเดิมนี้ด้วยตาตนเอง สามารถร่วมเดินทางมาท่องเที่ยวได้</p>
+                        <p class="lead" data-i18n="event-lead">หากคุณต้องการสัมผัสความขลังและวัฒนธรรมประเพณีดั้งเดิมนี้ด้วยตาตนเอง สามารถร่วมเดินทางมาท่องเที่ยวได้</p>
                         
                         <ul class="event-meta-list">
                             <li>
                                 <div class="meta-icon"><i class="fa-regular fa-calendar-days"></i></div>
                                 <div class="meta-text">
-                                    <strong>ช่วงเวลาจัดงาน:</strong>
-                                    <span>ทุกปีในวันวิสาขบูชา (วันแปดเป็ง เดือน 8 เหนือ) ช่วงเวลาประมาณเดือนพฤษภาคม</span>
+                                    <strong data-i18n="event-label-time">ช่วงเวลาจัดงาน:</strong>
+                                    <span data-i18n="event-val-time">ทุกปีในวันวิสาขบูชา (วันแปดเป็ง เดือน 8 เหนือ) ช่วงเวลาประมาณเดือนพฤษภาคม</span>
                                 </div>
                             </li>
                             <li>
                                 <div class="meta-icon"><i class="fa-solid fa-location-dot"></i></div>
                                 <div class="meta-text">
-                                    <strong>สถานที่จัดงาน:</strong>
-                                    <span>วัดศรีหลวงแจ้ซ้อน ต.แจ้ซ้อน อ.เมืองปาน จ.ลำปาง</span>
+                                    <strong data-i18n="event-label-loc">สถานที่จัดงาน:</strong>
+                                    <span data-i18n="event-val-loc">วัดศรีหลวงแจ้ซ้อน ต.แจ้ซ้อน อ.เมืองปาน จ.ลำปาง</span>
                                 </div>
                             </li>
                             <li>
                                 <div class="meta-icon"><i class="fa-solid fa-circle-info"></i></div>
                                 <div class="meta-text">
-                                    <strong>ข้อปฏิบัติในการร่วมงาน:</strong>
-                                    <span>สามารถร่วมรำถวาย ถ่ายภาพ และสรงน้ำพระธาตุร่วมกับคนในพื้นที่ได้ด้วยกิริยาที่เคารพ</span>
+                                    <strong data-i18n="event-label-rules">ข้อปฏิบัติในการร่วมงาน:</strong>
+                                    <span data-i18n="event-val-rules">สามารถร่วมรำถวาย ถ่ายภาพ และสรงน้ำพระธาตุร่วมกับคนในพื้นที่ได้ด้วยกิริยาที่เคารพ</span>
                                 </div>
                             </li>
                         </ul>
@@ -334,13 +339,13 @@
                     <div class="map-card scroll-reveal">
                         <div class="map-header">
                             <i class="fa-solid fa-map-location-dot"></i>
-                            <span>แผนที่ที่ตั้ง: วัดศรีหลวงแจ้ซ้อน</span>
+                            <span data-i18n="map-title">แผนที่ที่ตั้ง: วัดศรีหลวงแจ้ซ้อน</span>
                         </div>
                         <div class="map-iframe-container">
                             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3774.2045952678125!2d99.46747517596853!3d18.833633859663784!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30d97bf97d363d23%3A0xe54e3b1c67d34191!2sWat%20Si%20Luang%20Chae%20Son!5e0!3m2!1sen!2sth!4v1700000000000!5m2!1sen!2sth" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                         </div>
                         <div class="map-footer text-center">
-                            <a href="https://maps.app.goo.gl/r66iXmXWszVqN6pT9" target="_blank" class="btn btn-outline btn-sm"><i class="fa-solid fa-location-arrow"></i> เปิดใน Google Maps</a>
+                            <a href="https://maps.app.goo.gl/r66iXmXWszVqN6pT9" target="_blank" class="btn btn-outline btn-sm" data-i18n-html="map-btn"><i class="fa-solid fa-location-arrow"></i> เปิดใน Google Maps</a>
                         </div>
                     </div>
                 </div>
@@ -351,11 +356,11 @@
     <!-- Footer -->
     <footer class="main-footer">
         <div class="container text-center">
-            <div class="footer-logo">
+            <div class="footer-logo" data-i18n-html="footer-logo-main">
                 <span class="gold-text">เมืองปาน</span>ฮ่วมใจ
             </div>
-            <p class="footer-copy">&copy; 2026 โครงการเมืองปานฮ่วมใจ สืบสานผีขน ปั้นเศรษฐกิจการท่องเที่ยวชุมชน (ปีที่ 1)</p>
-            <p class="footer-info">พัฒนาขึ้นเพื่อส่งเสริมการท่องเที่ยวเชิงวัฒนธรรมและร่วมอนุรักษ์อัตลักษณ์ล้านนา</p>
+            <p class="footer-copy" data-i18n="footer-copy">&copy; 2026 โครงการเมืองปานฮ่วมใจ สืบสานผีขน ปั้นเศรษฐกิจการท่องเที่ยวชุมชน (ปีที่ 1)</p>
+            <p class="footer-info" data-i18n="footer-info">พัฒนาขึ้นเพื่อส่งเสริมการท่องเที่ยวเชิงวัฒนธรรมและร่วมอนุรักษ์อัตลักษณ์ล้านนา</p>
             <div class="social-links">
                 <a href="http://www.lampangculture.com" target="_blank" title="สำนักงานวัฒนธรรมจังหวัดลำปาง"><i class="fa-solid fa-globe"></i></a>
                 <a href="https://www.facebook.com" target="_blank" title="Facebook"><i class="fa-brands fa-facebook"></i></a>
